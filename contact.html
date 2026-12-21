@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Pulsar Café, view opening hours, or send us a message.">
+    <title>Pulsar Café | Contact</title>
+    <link rel="stylesheet" href="a.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="PulsarGrid-Cafe.html" aria-label="Pulsar Café home">
+                <span class="brand-mark">P</span>
+                Pulsar Café
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+            </button>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="PulsarGrid-Cafe.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a class="active" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <p class="eyebrow">Come on over</p>
+                <h1>We would love to see you.</h1>
+                <p>Find us in the heart of the neighbourhood, or send a note and we will get back to you.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">Visit Pulsar</p>
+                    <h2>Stop by for a cup.</h2>
+                    <div class="info-grid">
+                        <article class="info-card">
+                            <h3>Address</h3>
+                            <p>42 Garden Street<br>Maple District</p>
+                        </article>
+                        <article class="info-card">
+                            <h3>Hours</h3>
+                            <p>Mon–Fri: 7am–6pm<br>Sat–Sun: 8am–5pm</p>
+                        </article>
+                        <article class="info-card">
+                            <h3>Say hello</h3>
+                            <p><a href="tel:+15550101420">(555) 010-1420</a><br><a href="mailto:hello@pulsarcafe.example">hello@pulsarcafe.example</a></p>
+                        </article>
+                    </div>
+                </div>
+
+                <form class="contact-card" id="contact-form" novalidate>
+                    <h2>Send a message</h2>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button class="button" type="submit">Send message</button>
+                    <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span data-year></span> Pulsar Café. Made with care.</p>
+            <div class="footer-links">
+                <a href="PulsarGrid-Cafe.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Visit</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
